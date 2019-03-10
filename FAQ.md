@@ -12,7 +12,7 @@
 
 **Q:** Cela me demande d'entré un mot de passe !
 
-**A:** Il faut entré un mot de passe puis le confirmer pour MYSQL. Puis, plus tard encore pour phpMyAdmin.
+**A:** Il faut entré un mot de passe puis le confirmer pour MYSQL. Puis, plus tard encore pour phpMyAdmin. (Utiliser le même)
 
 **Q:** apache2 ou lighttpd
 
