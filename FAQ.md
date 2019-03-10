@@ -7,6 +7,7 @@
 ![pbkathSLI6](https://user-images.githubusercontent.com/14856114/54089844-c2b4a800-4343-11e9-82f0-117d1934129d.png)
 
 **Q:** Que dois-je faire ?
+
 **A:** Suffit de cliqué sur la quatrième option (le "Ok")
 
 **Q:** Cela me demande d'entré un mot de passe !
