@@ -11,7 +11,7 @@
 
 **Q:** Cela me demande d'entré un mot de passe !
 
-**A:** Il faut entré un mot de passe pour MYSQL. Puis, une confirmation et plus tard encore une fois pour phpMyAdmin.Et un autre mot de passe pour le compte root de phpMyAdmin. (Vous pouvez choisir le même, mais je ne recommande pas)
+**A:** Il faut entré un mot de passe puis le confirmer pour MYSQL. Puis, plus tard encore pour phpMyAdmin.
 
 **Q:** apache2 ou lighttpd
 
