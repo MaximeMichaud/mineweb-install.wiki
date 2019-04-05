@@ -79,6 +79,8 @@ Retournez sur le générateur de mots de passe et générez un nouveau mot de pa
 Confirmez-le :
 ![
 ](https://img.hynity.com/images/2019/04/05/putty_0XkiduwMIZ.png)
+Puis encore le mot de passe de MySQL : ![RFdXlFh3Mb](https://user-images.githubusercontent.com/14856114/55646463-45951b00-57a9-11e9-8a32-85eee7577cac.png)
+
 Renseignez ensuite le mot de passe de l'administrateur (user "root" mysql).
 Quand vous voyez ceci, l'installation est terminée.
 ![enter image description here](https://img.hynity.com/images/2019/04/05/putty_XaiirfG3XB.png)
